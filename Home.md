@@ -9,6 +9,15 @@ Bed Kit from BaseBuildingPlus.
 
 Sleeping Bags from OP_BaseItems.
 
+ATTENTION EXPANSION MOD USERS!
+You must complete this step before proceeding to make sure this mod works.
+Please go to your expansion mission file located here :
+
+`mpmissions/Expansion.ChernarusPlus/init.c`
+
+Then update your StartingEquipSetup function to lines 61-63 in the example here :
+https://github.com/Mka0207/DayZ-Bed-Respawning/blob/master/Example_Mission_File/expansion/init.c
+
 ## Step #1
 Go to your root DayZ folder and locate the "!Workshop folder", open it and find the "@Bed-Respawning" folder.
 Open the folder and copy the "BedRespawn" folder into your servers "profile" folder. After that, copy the key file from the "Keys" folder and paste it into your servers root "keys" folder.
