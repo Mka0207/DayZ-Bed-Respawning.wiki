@@ -15,7 +15,7 @@ Please go to your expansion mission file located here :
 
 `mpmissions/Expansion.ChernarusPlus/init.c`
 
-Then update your StartingEquipSetup function to lines 61-63 in the example here :
+Then update your StartingEquipSetup function to add lines 61-63 in the example here :
 https://github.com/Mka0207/DayZ-Bed-Respawning/blob/master/Example_Mission_File/expansion/init.c
 
 ## Step #1
