@@ -1,3 +1,5 @@
+![](https://steamuserimages-a.akamaihd.net/ugc/1173698544688557744/82BA08CB0B4B0038CA33F331D6A21C612AEA9971/)
+
 # Currently Supported Mods :
 Sleeping Bags from MunghardsItempack.
 Bed Kit from Base_Storage.
