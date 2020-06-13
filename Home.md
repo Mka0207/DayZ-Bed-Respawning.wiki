@@ -9,7 +9,7 @@ Bed Kit from BaseBuildingPlus.
 
 Sleeping Bags from OP_BaseItems.
 
-ATTENTION EXPANSION MOD USERS!
+## ATTENTION EXPANSION MOD USERS!
 You must complete this step before proceeding to make sure this mod works.
 Please go to your expansion mission file located here :
 
